@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # 🤖 Free Claude Code
@@ -521,3 +522,6 @@ Run them in that order before pushing. CI enforces the same checks.
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
+=======
+# HoaAn
+>>>>>>> f69c3722fdcae45ac37f1e417843548975a828be
